@@ -119,4 +119,3 @@ tableau-de-bord-secretaire-general/
 **Amira Lemrani**
 📍 Maroc · 🔗 [LinkedIn](https://www.linkedin.com/in/amira-lemrani-b3b45423b/) · 📧 lemraniamira@gmail.com
 
-⭐ Si ce projet vous plaît, n'hésitez pas à laisser une étoile ou à me faire un retour !
