@@ -8,13 +8,17 @@
 
 ## 🖼️ Aperçu
 
-| Synthèse | Suivi du courrier |
-|---|---|
-| ![Synthèse](images/1-synthese.png) | ![Suivi du courrier](images/2-courrier.png) |
+### 1. Synthèse
+![Synthèse](images/synthese.png)
 
-| Réclamations des citoyens | Projets de développement |
-|---|---|
-| ![Réclamations](images/3-reclamations.png) | ![Projets](images/4-projets.png) |
+### 2. Suivi du courrier
+![Suivi du courrier](images/courrier.png)
+
+### 3. Réclamations des citoyens
+![Réclamations](images/reclamations.png)
+
+### 4. Projets de développement
+![Projets](images/projets.png)
 
 ---
 
@@ -98,10 +102,10 @@ Ce tableau de bord **centralise ces informations dans un seul rapport**, avec de
 tableau-de-bord-secretaire-general/
 ├── README.md
 └── images/
-    ├── 1-synthese.png
-    ├── 2-courrier.png
-    ├── 3-reclamations.png
-    └── 4-projets.png
+    ├── synthese.png
+    ├── courrier.png
+    ├── reclamations.png
+    └── projets.png
 ```
 
 ---
@@ -114,3 +118,5 @@ tableau-de-bord-secretaire-general/
 
 **Amira Lemrani**
 📍 Maroc · 🔗 [LinkedIn](https://www.linkedin.com/in/amira-lemrani-b3b45423b/) · 📧 lemraniamira@gmail.com
+
+⭐ Si ce projet vous plaît, n'hésitez pas à laisser une étoile ou à me faire un retour !
